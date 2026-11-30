@@ -10,14 +10,14 @@
   ******************************************************************************
  */
 function isPagesDirectory() {
-  const pathSegments = window.location.pathname.split("/").filter(Boolean);
-  return pathSegments.at(-2) === "pages";
+  const pathSegments = window.location.pathname.split('/').filter(Boolean);
+  return pathSegments.at(-2) === 'pages';
 }
 
 export function getPagesBasePath() {
-  return isPagesDirectory() ? "" : "pages/";
+  return isPagesDirectory() ? '' : 'pages/';
 }
 
 export function getAssetsBasePath() {
-  return isPagesDirectory() ? "../assets/" : "assets/";
+  return isPagesDirectory() ? '../assets/' : 'assets/';
 }

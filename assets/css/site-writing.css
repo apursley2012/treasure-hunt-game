@@ -24,7 +24,8 @@ body:not(.app-body) main.site-writing {
   counter-reset: writing-section;
 }
 body:not(.app-body):has(main.site-writing) {
-  background: radial-gradient(circle at 20% -10%, #a7ff001a, transparent 34%),
+  background:
+    radial-gradient(circle at 20% -10%, #a7ff001a, transparent 34%),
     linear-gradient(135deg, var(--bg), #050706 100%);
 }
 body:not(.app-body) main.site-writing > .eyebrow {
@@ -37,8 +38,8 @@ body:not(.app-body) main.site-writing > .eyebrow {
   border-radius: 0;
   background: none;
   color: var(--lime);
-  font: 800 .76rem/1.5 var(--font-body);
-  letter-spacing: .14em;
+  font: 800 0.76rem/1.5 var(--font-body);
+  letter-spacing: 0.14em;
   text-transform: uppercase;
   text-align: left;
 }
@@ -51,7 +52,7 @@ body:not(.app-body) main.site-writing > h1 {
   font-size: clamp(2.4rem, 5vw, 4.5rem);
   font-weight: 800;
   line-height: 1.08;
-  letter-spacing: -.05em;
+  letter-spacing: -0.05em;
   text-align: left;
   text-wrap: balance;
 }
@@ -63,10 +64,12 @@ body:not(.app-body) main.site-writing > p:not(.eyebrow) {
   padding: 0;
   border: 0;
   color: #c3d0cc;
-  font: 400 clamp(1.05rem, 1.5vw, 1.2rem)/1.8 var(--font-body);
+  font: 400 clamp(1.05rem, 1.5vw, 1.2rem) / 1.8 var(--font-body);
   text-align: left;
 }
-body:not(.app-body) main.site-writing > section.content-section:not(.article-toc),
+body:not(.app-body)
+  main.site-writing
+  > section.content-section:not(.article-toc),
 body:not(.app-body) main.site-writing > article.content-section {
   counter-increment: writing-section;
   position: relative;
@@ -81,13 +84,19 @@ body:not(.app-body) main.site-writing > article.content-section {
   box-shadow: none;
   color: var(--white);
 }
-body:not(.app-body) main.site-writing > section.content-section:not(.article-toc):nth-of-type(even),
-body:not(.app-body) main.site-writing > article.content-section:nth-of-type(even) {
+body:not(.app-body)
+  main.site-writing
+  > section.content-section:not(.article-toc):nth-of-type(even),
+body:not(.app-body)
+  main.site-writing
+  > article.content-section:nth-of-type(even) {
   background: #101a14;
 }
-body:not(.app-body) main.site-writing > section.content-section:not(.article-toc)::before,
+body:not(.app-body)
+  main.site-writing
+  > section.content-section:not(.article-toc)::before,
 body:not(.app-body) main.site-writing > article.content-section::before {
-  content: "PROJECT NOTES / " counter(writing-section, decimal-leading-zero);
+  content: 'PROJECT NOTES / ' counter(writing-section, decimal-leading-zero);
   display: block;
   position: static;
   width: auto;
@@ -97,15 +106,15 @@ body:not(.app-body) main.site-writing > article.content-section::before {
   border: 0;
   background: none;
   color: var(--lime);
-  font: 800 .7rem/1.5 var(--font-body);
-  letter-spacing: .13em;
+  font: 800 0.7rem/1.5 var(--font-body);
+  letter-spacing: 0.13em;
 }
 body:not(.app-body) main.site-writing .content-section h2,
 body:not(.app-body) main.site-writing .content-section h3,
 body:not(.app-body) main.site-writing .content-section h4 {
   font-family: var(--font-display);
   color: var(--white);
-  letter-spacing: -.035em;
+  letter-spacing: -0.035em;
   text-transform: none;
 }
 body:not(.app-body) main.site-writing .content-section h2 {
@@ -116,7 +125,7 @@ body:not(.app-body) main.site-writing .content-section h2 {
   line-height: 1.18;
 }
 body:not(.app-body) main.site-writing .content-section h2::after {
-  content: "";
+  content: '';
   display: block;
   width: 76px;
   height: 3px;
@@ -140,16 +149,24 @@ body:not(.app-body) main.site-writing .content-section figcaption {
   line-height: 1.8;
 }
 body:not(.app-body) main.site-writing .content-section strong,
-body:not(.app-body) main.site-writing .content-section b { color: #fff; }
-body:not(.app-body) main.site-writing .content-section a { color: #c8ff73; }
-body:not(.app-body) main.site-writing .content-section a:hover { color: #fff; }
+body:not(.app-body) main.site-writing .content-section b {
+  color: #fff;
+}
+body:not(.app-body) main.site-writing .content-section a {
+  color: #c8ff73;
+}
+body:not(.app-body) main.site-writing .content-section a:hover {
+  color: #fff;
+}
 body:not(.app-body) main.site-writing .content-section blockquote {
   background: #a7ff0012;
   border-left: 4px solid var(--lime);
   color: #efffca;
   box-shadow: none;
 }
-body:not(.app-body) main.site-writing .content-section blockquote p { color: #efffca; }
+body:not(.app-body) main.site-writing .content-section blockquote p {
+  color: #efffca;
+}
 body:not(.app-body) main.site-writing .content-section table {
   width: 100%;
   background: #0c150f;
@@ -210,9 +227,15 @@ body:not(.app-body) main.site-writing :focus-visible {
 }
 
 @media (max-width: 650px) {
-  body:not(.app-body) main.site-writing { padding: 28px 0 65px; }
-  body:not(.app-body) main.site-writing > h1 { font-size: clamp(2rem, 9vw, 3.2rem); }
-  body:not(.app-body) main.site-writing > section.content-section:not(.article-toc),
+  body:not(.app-body) main.site-writing {
+    padding: 28px 0 65px;
+  }
+  body:not(.app-body) main.site-writing > h1 {
+    font-size: clamp(2rem, 9vw, 3.2rem);
+  }
+  body:not(.app-body)
+    main.site-writing
+    > section.content-section:not(.article-toc),
   body:not(.app-body) main.site-writing > article.content-section {
     padding: 22px;
     border-radius: var(--radius-md);

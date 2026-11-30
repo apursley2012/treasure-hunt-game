@@ -9,19 +9,18 @@
  * License: Proprietary; see LICENSE                                           *
   ******************************************************************************
  */
-import { getPagesBasePath } from "./paths.js";
-
+import { getPagesBasePath } from './paths.js';
 
 const NAVIGATION_ITEMS = [
-  ["Game", "index.html"],
-  ["Info", "info.html"],
-  ["Case Study", "case-study.html"],
-  ["Articles", "articles.html"],
-  ["Reflection", "reflection.html"],
+  ['Game', 'index.html'],
+  ['Info', 'info.html'],
+  ['Case Study', 'case-study.html'],
+  ['Articles', 'articles.html'],
+  ['Reflection', 'reflection.html'],
 ];
 
 function getCurrentPage() {
-  return window.location.pathname.split("/").pop() || "index.html";
+  return window.location.pathname.split('/').pop() || 'index.html';
 }
 
 export function createNavigationMarkup() {
@@ -29,11 +28,11 @@ export function createNavigationMarkup() {
 
   const links = NAVIGATION_ITEMS.map(([label, href]) => {
     const isActive = href === currentPage;
-    const activeClass = isActive ? ' class="active"' : "";
-    const currentAttribute = isActive ? ' aria-current="page"' : "";
+    const activeClass = isActive ? ' class="active"' : '';
+    const currentAttribute = isActive ? ' aria-current="page"' : '';
 
     return `<a href="${getPagesBasePath()}${href}"${activeClass}${currentAttribute}>${label}</a>`;
-  }).join("");
+  }).join('');
 
   return `
     <button
@@ -51,28 +50,31 @@ export function createNavigationMarkup() {
 }
 
 export function configureNavigationToggle() {
-  const toggle = document.querySelector(".nav-toggle");
-  const navigation = document.querySelector("#primary-navigation");
+  const toggle = document.querySelector('.nav-toggle');
+  const navigation = document.querySelector('#primary-navigation');
 
   if (!toggle || !navigation) {
     return;
   }
 
-  toggle.addEventListener("click", () => {
-    const isOpen = toggle.getAttribute("aria-expanded") === "true";
-    toggle.setAttribute("aria-expanded", String(!isOpen));
-    navigation.classList.toggle("is-open", !isOpen);
+  toggle.addEventListener('click', () => {
+    const isOpen = toggle.getAttribute('aria-expanded') === 'true';
+    toggle.setAttribute('aria-expanded', String(!isOpen));
+    navigation.classList.toggle('is-open', !isOpen);
   });
 
   // Escape closes the compact navigation whether focus is on its toggle or a link.
   const closeOnEscape = (event) => {
-    if (event.key === "Escape" && toggle.getAttribute("aria-expanded") === "true") {
-      toggle.setAttribute("aria-expanded", "false");
-      navigation.classList.remove("is-open");
+    if (
+      event.key === 'Escape' &&
+      toggle.getAttribute('aria-expanded') === 'true'
+    ) {
+      toggle.setAttribute('aria-expanded', 'false');
+      navigation.classList.remove('is-open');
       toggle.focus();
     }
   };
 
-  toggle.addEventListener("keydown", closeOnEscape);
-  navigation.addEventListener("keydown", closeOnEscape);
+  toggle.addEventListener('keydown', closeOnEscape);
+  navigation.addEventListener('keydown', closeOnEscape);
 }

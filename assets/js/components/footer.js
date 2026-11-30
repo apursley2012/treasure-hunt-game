@@ -9,18 +9,18 @@
   ******************************************************************************
  */
 
-import { getPagesBasePath } from "./paths.js";
+import { getPagesBasePath } from './paths.js';
 
 const FOOTER_LINKS = [
-  ["Case Study", "case-study.html"],
-  ["Articles", "articles.html"],
-  ["Privacy", "privacy.html"],
-  ["Terms", "terms.html"],
-  ["Accessibility", "accessibility.html"],
+  ['Case Study', 'case-study.html'],
+  ['Articles', 'articles.html'],
+  ['Privacy', 'privacy.html'],
+  ['Terms', 'terms.html'],
+  ['Accessibility', 'accessibility.html'],
 ];
 
 export function renderFooter() {
-  const footer = document.querySelector("[data-site-footer]");
+  const footer = document.querySelector('[data-site-footer]');
 
   if (!footer) {
     return;
@@ -28,10 +28,10 @@ export function renderFooter() {
 
   const base = getPagesBasePath();
   const links = FOOTER_LINKS.map(
-    ([label, path]) => `<a href="${base}${path}">${label}</a>`,
-  ).join("");
+    ([label, path]) => `<a href="${base}${path}">${label}</a>`
+  ).join('');
 
-  footer.className = "site-footer";
+  footer.className = 'site-footer';
   footer.innerHTML = `
     <div class="footer-inner">
       <span>Treasure Hunt Game</span>

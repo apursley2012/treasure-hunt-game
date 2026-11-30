@@ -8,8 +8,7 @@
  * License: Proprietary; see LICENSE                                           *
   ******************************************************************************
  */
-import { getPagesBasePath, getAssetsBasePath } from "./paths.js";
-
+import { getPagesBasePath, getAssetsBasePath } from './paths.js';
 
 export function createBrandMarkup() {
   return `

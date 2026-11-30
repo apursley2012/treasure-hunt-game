@@ -23,18 +23,20 @@ body {
   min-height: 100vh;
   font-family: var(--font-body, system-ui, sans-serif);
   color: var(--white);
-  background: radial-gradient(circle at 25% 10%, #a7ff001a, #00000000 28%),
-      radial-gradient(circle at 85% 0%, #a7ff0014, #00000000 26%),
-      linear-gradient(135deg, #000000 0%, #050505 45%, #0b0f0f 100%);
+  background:
+    radial-gradient(circle at 25% 10%, #a7ff001a, #00000000 28%),
+    radial-gradient(circle at 85% 0%, #a7ff0014, #00000000 26%),
+    linear-gradient(135deg, #000000 0%, #050505 45%, #0b0f0f 100%);
 }
 
 body::before {
-  content: "";
+  content: '';
   position: fixed;
   inset: 0;
   pointer-events: none;
-  background-image: linear-gradient(#ffffff06 1px, #00000000 1px),
-      linear-gradient(90deg, #ffffff06 1px, #00000000 1px);
+  background-image:
+    linear-gradient(#ffffff06 1px, #00000000 1px),
+    linear-gradient(90deg, #ffffff06 1px, #00000000 1px);
   background-size: 44px 44px;
   mask-image: linear-gradient(to bottom, #000000b2, #00000000 80%);
 }
@@ -85,7 +87,6 @@ p {
   font-size: clamp(1.02rem, 1.7vw, 1.24rem);
   max-width: 64ch;
 }
-
 
 :where(a, button, select, [tabindex]):focus-visible {
   outline: 3px solid var(--lime);

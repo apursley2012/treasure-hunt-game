@@ -10,26 +10,26 @@
  ******************************************************************************
  */
 
-import { createBrandMarkup } from "./brand.js";
+import { createBrandMarkup } from './brand.js';
 import {
-	configureNavigationToggle,
-	createNavigationMarkup,
-} from "./navigation.js";
+  configureNavigationToggle,
+  createNavigationMarkup,
+} from './navigation.js';
 
 export function renderHeader() {
-	const header = document.querySelector("[data-site-header]");
+  const header = document.querySelector('[data-site-header]');
 
-	if (!header) {
-		return;
-	}
+  if (!header) {
+    return;
+  }
 
-	header.className = "site-header";
-	header.innerHTML = `
+  header.className = 'site-header';
+  header.innerHTML = `
     <div class="header-inner">
       ${createBrandMarkup()}
       ${createNavigationMarkup()}
     </div>
   `;
 
-	configureNavigationToggle();
+  configureNavigationToggle();
 }

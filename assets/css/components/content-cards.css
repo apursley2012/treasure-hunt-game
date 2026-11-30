@@ -80,9 +80,7 @@ body:not(.app-body) main.content-page > p:not(.eyebrow) {
   padding: clamp(24px, 4vw, 44px);
   border: 1px solid #a7ff003d;
   border-radius: 28px;
-  background:
-    linear-gradient(180deg, #ffffff13, #ffffff07),
-    #080a0af5;
+  background: linear-gradient(180deg, #ffffff13, #ffffff07), #080a0af5;
   box-shadow:
     0 24px 70px #0000007a,
     0 0 32px #a7ff001a;
@@ -101,7 +99,7 @@ body:not(.app-body) main.content-page > p:not(.eyebrow) {
 }
 
 .content-section h2::after {
-  content: "";
+  content: '';
   display: block;
   width: 76px;
   height: 3px;

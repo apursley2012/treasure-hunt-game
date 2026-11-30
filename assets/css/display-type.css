@@ -11,8 +11,8 @@
  */
 
 :root {
-  --font-display: "Space Grotesk", "Arial", sans-serif;
-  --font-body: "Sora", "Arial", sans-serif;
+  --font-display: 'Space Grotesk', 'Arial', sans-serif;
+  --font-body: 'Sora', 'Arial', sans-serif;
 }
 
 body {
@@ -31,7 +31,7 @@ body .info-heading h2,
 body .info-bottom h2,
 body .info-tile h3,
 body .info-story-item h3,
-body main.site-writing>h1,
+body main.site-writing > h1,
 body main.site-writing .content-section h2,
 body main.site-writing .content-section h3,
 body main.site-writing .content-section h4 {
@@ -72,11 +72,10 @@ body label {
 }
 
 @media (max-width: 600px) {
-
   body h1,
   body .info-hero h1,
   body .site-information h1,
-  body main.site-writing>h1 {
+  body main.site-writing > h1 {
     letter-spacing: -0.03em;
   }
 }
@@ -135,5 +134,5 @@ code,
 pre,
 kbd,
 samp {
-  font-family: "Cascadia Code", "Consolas", monospace;
+  font-family: 'Cascadia Code', 'Consolas', monospace;
 }
